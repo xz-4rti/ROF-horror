@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Relic of the Forgotten</title>
+    <link rel="stylesheet" href="./styles/styles.css">
+</head>
+
+<body>
+    <div class="particles" id="particles"></div>
+
+    <div class="game-container">
+        <h1 class="game-title">RELIC OF THE FORGOTTEN</h1>
+
+        <div class="menu-buttons">
+            <button class="menu-btn" id="playBtn">Play</button>
+            <button class="menu-btn" id="characterBtn">Character</button>
+            <button class="menu-btn" id="exitBtn">Exit</button>
+        </div>
+    </div>
+
+    <div class="selected-character-display" id="selectedCharacterDisplay" style="display: none;">
+        <div class="character-avatar" id="mainCharacterAvatar">👤</div>
+        <div class="character-name" id="mainCharacterName">No Character</div>
+    </div>
+
+    <!-- Character Modal -->
+    <div class="character-modal" id="characterModal">
+        <div class="modal-content">
+            <h2>Character Selection</h2>
+            <p>Choose your character to venture into the haunted realm.</p>
+
+            <div class="character-grid" id="characterGrid">
+                <div class="character-slot" data-character="0">
+                    <div class="character-avatar">🧙‍♂️</div>
+                    <div class="character-name">Wizard</div>
+                </div>
+                <div class="character-slot" data-character="1">
+                    <div class="character-avatar">⚔️</div>
+                    <div class="character-name">Knight</div>
+                </div>
+                <div class="character-slot" data-character="2">
+                    <div class="character-avatar">🏹</div>
+                    <div class="character-name">Archer</div>
+                </div>
+                <div class="character-slot" data-character="3">
+                    <div class="character-avatar">🗡️</div>
+                    <div class="character-name">Rogue</div>
+                </div>
+                <div class="character-slot" data-character="4">
+                    <div class="character-avatar">🔮</div>
+                    <div class="character-name">Mystic</div>
+                </div>
+                <div class="character-slot" data-character="5">
+                    <div class="character-avatar">🛡️</div>
+                    <div class="character-name">Paladin</div>
+                </div>
+            </div>
+
+            <button class="close-btn" id="closeCharacterModal">Close</button>
+        </div>
+    </div>
+
+    <!-- Exit Confirmation Modal -->
+    <div class="exit-modal" id="exitModal">
+        <div class="modal-content">
+            <h2>Exit Game</h2>
+            <p>Are you sure you want to leave the haunted realm?</p>
+            <div class="exit-buttons">
+                <button class="close-btn confirm-btn" id="confirmExit">Yes, Exit</button>
+                <button class="close-btn cancel-btn" id="cancelExit">Cancel</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="./js/script.js"></script>
+</body>
+
+</html>
